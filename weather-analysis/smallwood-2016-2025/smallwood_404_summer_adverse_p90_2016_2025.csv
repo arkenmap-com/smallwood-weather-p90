@@ -1,0 +1,27 @@
+field,adverse_percentile,value,tail,valid_summer_observations,missing_summer_observations,note
+HOURLY_PRECIPITATION,P10,0.0,lower,22079,1,P10 used so the result represents the adverse (dry/low) tail.
+HOURLY_TEMPERATURE,P90,27.5,upper,22079,1,P90 used for the adverse high tail.
+HOURLY_RELATIVE_HUMIDITY,P10,25.0,lower,22079,1,P10 used so the result represents the adverse (dry/low) tail.
+HOURLY_WIND_SPEED,P90,9.2,upper,22079,1,P90 used for the adverse high tail.
+HOURLY_WIND_DIRECTION,P90,324.0,not severity ordered,22079,1,Direction is circular; linear P90 is not a worst-fire threshold.
+HOURLY_WIND_GUST,P90,21.6,upper,19855,2225,P90 used for the adverse high tail.
+HOURLY_FINE_FUEL_MOISTURE_CODE,P90,93.84,upper,22074,6,P90 used for the adverse high tail.
+HOURLY_INITIAL_SPREAD_INDEX,P90,9.8177,upper,22074,6,P90 used for the adverse high tail.
+HOURLY_FIRE_WEATHER_INDEX,P90,33.963100000000004,upper,22074,6,P90 used for the adverse high tail.
+PRECIPITATION,P10,0.0,lower,920,21160,P10 used so the result represents the adverse (dry/low) tail.
+FINE_FUEL_MOISTURE_CODE,P90,94.9249,upper,920,21160,P90 used for the adverse high tail.
+INITIAL_SPREAD_INDEX,P90,13.709100000000001,upper,920,21160,P90 used for the adverse high tail.
+FIRE_WEATHER_INDEX,P90,42.5844,upper,920,21160,P90 used for the adverse high tail.
+DUFF_MOISTURE_CODE,P90,155.1951,upper,920,21160,P90 used for the adverse high tail.
+DROUGHT_CODE,P90,545.35,upper,920,21160,P90 used for the adverse high tail.
+BUILDUP_INDEX,P90,171.5448,upper,920,21160,P90 used for the adverse high tail.
+RN_1_PLUVIO1,P10,0.0,lower,11024,11056,P10 used so the result represents the adverse (dry/low) tail.
+SNOW_DEPTH,P10,0.0,lower,11024,11056,P10 used so the result represents the adverse (dry/low) tail.
+PRECIP_PLUVIO1_TOTAL,P10,0.0,lower,11024,11056,P10 used so the result represents the adverse (dry/low) tail.
+RN_1_PLUVIO2,P10,0.0,lower,11024,11056,P10 used so the result represents the adverse (dry/low) tail.
+PRECIP_PLUVIO2_TOTAL,P10,0.0,lower,11024,11056,P10 used so the result represents the adverse (dry/low) tail.
+RN_1_RIT,P10,0.0,lower,11024,11056,P10 used so the result represents the adverse (dry/low) tail.
+PRECIP_RIT_TOTAL,P10,0.0,lower,11024,11056,P10 used so the result represents the adverse (dry/low) tail.
+PRECIP_RGT,P10,0.0,lower,13232,8848,P10 used so the result represents the adverse (dry/low) tail.
+SOLAR_RADIATION_LICOR,P90,0.0,upper,11024,11056,P90 used for the adverse high tail.
+SOLAR_RADIATION_CM3,P90,0.0,upper,11024,11056,P90 used for the adverse high tail.

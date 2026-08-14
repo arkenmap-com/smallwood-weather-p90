@@ -1,0 +1,48 @@
+{
+  "station_code": "404",
+  "station_name": "SMALLWOOD",
+  "requested_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "first_observation": "2016010100",
+  "last_observation": "2025123122",
+  "observation_rows": 87536,
+  "rows_by_year": {
+    "2016": 8783,
+    "2017": 8757,
+    "2018": 8757,
+    "2019": 8758,
+    "2020": 8777,
+    "2021": 8759,
+    "2022": 8759,
+    "2023": 8760,
+    "2024": 8776,
+    "2025": 8650
+  },
+  "percentile": 90,
+  "percentile_method": "NumPy linear interpolation",
+  "calculation": "Each numeric measurement field independently over all non-missing station observations.",
+  "excluded_fields": [
+    "DANGER_RATING",
+    "DATE_TIME",
+    "PRECIP_PLUVIO1_STATUS",
+    "PRECIP_PLUVIO2_STATUS",
+    "PRECIP_RIT_STATUS",
+    "SNOW_DEPTH_QUALITY",
+    "STATION_CODE",
+    "STATION_NAME"
+  ],
+  "source": "https://www.for.gov.bc.ca/ftp/HPR/external/!publish/BCWS_DATA_MART/",
+  "source_layout": "Consolidated annual observation CSVs where available; daily observation CSVs for 2024 and 2025.",
+  "possible_hour_rows": 87672,
+  "row_coverage_percent": 99.844875
+}
